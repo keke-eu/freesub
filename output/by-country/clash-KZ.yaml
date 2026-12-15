@@ -5,18 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - xiaohe
-  server: goji.dexort.space
-  port: 17065
+  server: 38.107.234.57
+  port: 8443
   udp: true
   type: vless
-  uuid: 51c2a578-0e07-4862-82c9-1428e317b132
-  flow: xtls-rprx-vision
+  uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
   tls: true
-  reality-opts:
-    public-key: 93924LbE6cwVVF6kCIT1Z0hoKmWJu_0RmnKzQsTz_SM
-    short-id: f9f1d5f7fa9ce307
-  servername: kz.chick-team.ru
-  client-fingerprint: firefox
+  servername: 3h-kazakhstan1.09vpn.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /vless/
 proxy-groups:
 - name: PROXIES
   type: select
