@@ -18,18 +18,16 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇱🇺 卢森堡 (Luxembourg) 02 - xiaohe
-  server: fi-pool-rw.hpdata.click
-  port: 443
+  server: 158.173.198.6
+  port: 11371
   udp: true
-  type: vless
-  uuid: 12755d63-ea77-4c60-ad26-0d83ae7a2fed
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: Mxaw6zfHftkK1NBLqLKGTQ9NQjCcWSY4eHLSJGzI3Xc
-    short-id: c28fef206ef396db
-  servername: wargaming.net
-  client-fingerprint: firefox
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
